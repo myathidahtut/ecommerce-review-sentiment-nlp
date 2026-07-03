@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+spacy
+torch
+transformers
+datasets
+evaluate
+prettytable
+
+# spaCy also requires the small English model:
+# python -m spacy download en_core_web_sm
